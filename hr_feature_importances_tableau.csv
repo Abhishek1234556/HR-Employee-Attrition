@@ -1,0 +1,13 @@
+Feature,Importance
+num__MonthlyIncome,0.06766732577999843
+num__Age,0.06254269285401022
+num__DailyRate,0.04761043941917579
+num__TotalWorkingYears,0.04579374735737756
+num__MonthlyRate,0.044734343105796534
+num__DistanceFromHome,0.04263858445320597
+num__YearsAtCompany,0.04182038021436554
+num__HourlyRate,0.04063468596470513
+num__YearsWithCurrManager,0.03915561322341402
+num__NumCompaniesWorked,0.03509508401128123
+cat__OverTime_Yes,0.030953120224815847
+num__StockOptionLevel,0.02935917074519165
